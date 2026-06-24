@@ -1,0 +1,119 @@
+{
+  "fine_tuned": {
+    "accuracy": 0.9375,
+    "per_class": {
+      "analysis": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "hot_take": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "reaction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "accuracy": 0.9375,
+      "macro avg": {
+        "precision": 0.9444444444444445,
+        "recall": 0.9333333333333332,
+        "f1-score": 0.9326599326599326,
+        "support": 32.0
+      },
+      "weighted avg": {
+        "precision": 0.9479166666666667,
+        "recall": 0.9375,
+        "f1-score": 0.9368686868686869,
+        "support": 32.0
+      }
+    }
+  },
+  "baseline_groq": {
+    "accuracy": 1.0,
+    "per_class": {
+      "analysis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "hot_take": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "reaction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      }
+    },
+    "unparsed": 0
+  },
+  "confusion_matrix": {
+    "labels": [
+      "analysis",
+      "hot_take",
+      "reaction"
+    ],
+    "matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "wrong_predictions": [
+    {
+      "text": "Five substitutes ruined the game. It completely removes the fatigue advantage and makes momentum swings meaningless.",
+      "true": "hot_take",
+      "pred": "analysis",
+      "confidence": 0.534
+    },
+    {
+      "text": "Tactical flexibility is overrated. The best teams in history won by being rigid and excellent at one system.",
+      "true": "hot_take",
+      "pred": "analysis",
+      "confidence": 0.451
+    }
+  ],
+  "hyperparameters": {
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "base_model": "distilbert-base-uncased"
+  }
+}

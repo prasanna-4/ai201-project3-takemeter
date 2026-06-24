@@ -1,0 +1,6 @@
+takemeter-model/
+_trainer_out/
+__pycache__/
+*.pyc
+.env
+.groq_key
